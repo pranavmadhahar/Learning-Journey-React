@@ -3,6 +3,10 @@
 This repository is part of my **Learning Journey series**, documenting growth across different stacks.  
 Here, I explore **React.js** for building dynamic, component-based web applications, focusing on clean repo hygiene, modular design, and recruiter-friendly storytelling.
 
+## Note
+These projects were built while following tutorials from **CodeWithHarry**, during my early learning phase before I formally adopted Git.  
+I later organized them into this repository to preserve my foundational work and highlight progression from guided learning to independent projects.
+
 ## Contents
 - Beginner React apps (components, props, state)
 - Routing and navigation with React Router
